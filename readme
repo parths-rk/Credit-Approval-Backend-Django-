@@ -1,0 +1,15 @@
+# title
+
+Credit Approval System API
+
+
+# run locally
+
+docker compose up --build
+
+# these are the api
+POST /api/register/
+POST /api/check-eligibility/
+POST /api/create-loan/
+GET  /api/view-loan/<loan_id>/
+GET  /api/view-loans/<customer_id>/
